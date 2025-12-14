@@ -1,0 +1,13 @@
+.slikeOpisContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  font-size: 20px;
+}
+
+.slikeOpisContainer img {
+  height: 20rem;
+  width: auto;
+  object-fit: contain;
+}

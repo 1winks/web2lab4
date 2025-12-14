@@ -1,0 +1,1 @@
+console.log("JS datoteka učitana: print2.js");
